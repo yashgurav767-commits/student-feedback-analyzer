@@ -40,7 +40,7 @@ streamlit run app.py
 
 ## Screenshots
 ### Submit feedback
-![Submit feedback](Submit.png)
+![Submit feedback](submit.png)
 
 ### Dashboard
-![Dashboard](Dashboard.png)
+![Dashboard](dashboard.png)
