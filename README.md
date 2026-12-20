@@ -39,4 +39,8 @@ streamlit run app.py
 - Planned: export reports, login for admins.
 
 ## Screenshots
-_Add screenshots of the app here._
+### Submit feedback
+![Submit feedback](Submit.png)
+
+### Dashboard
+![Dashboard](Dashboard.png)
